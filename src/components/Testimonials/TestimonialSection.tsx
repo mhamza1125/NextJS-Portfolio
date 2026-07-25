@@ -1,7 +1,4 @@
-'use client'
-
 import { Testimonial } from '@/lib/types'
-import { useState } from 'react'
 import SectionHeading from '../SectionHeading/SectionHeading'
 import TestimonialCard from './TestimonialCard'
 
@@ -10,33 +7,15 @@ interface TestimonialSectionProps {
 }
 
 const TestimonialSection: React.FC<TestimonialSectionProps> = ({ testimonials }) => {
-  const [activeCard, setActiveCard] = useState(0)
+  if (testimonials.length === 0) return null
 
   return (
     <section id="testimonials">
-      <SectionHeading
-        title="// Testimonials"
-        subtitle="Don't just take our word for it - see what actual users of our service have to say about their experience."
-      />
+      <SectionHeading title="// Testimonials" />
 
-      <div className="hide-scrollbar my-8 flex gap-8 overflow-x-auto">
+      <div className="my-8 md:my-12">
         {testimonials.map((testimonial, idx) => (
-          <TestimonialCard
-            key={idx}
-            testimonial={testimonial}
-            handleActiveCard={() => {
-              setActiveCard(idx)
-            }}
-          />
-        ))}
-      </div>
-
-      <div className="flex items-center justify-center gap-1 sm:hidden">
-        {testimonials.map((_, idx) => (
-          <div
-            key={idx}
-            className={`${idx === activeCard ? 'bg-accent size-[12px]' : 'size-[10px] bg-white/50'} rounded-full`}
-          />
+          <TestimonialCard key={idx} testimonial={testimonial} />
         ))}
       </div>
     </section>

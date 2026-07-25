@@ -1,9 +1,8 @@
 {
   "priority": 2,
-  "title": "Codevertiser",
-  "shortDescription": "A programming related article site to share my learnings",
-  "cover": "https://res.cloudinary.com/dyvkdwzcj/image/upload/v1656970810/Codevertiser_xlxdje.png",
-  "livePreview": "https://example.com/beta",
-  "visitors": "8K Visitors",
-  "earned": "$400 Earned"
+  "title": "HR & Leave Management System",
+  "role": "Backend engineer",
+  "description": "Bidirectional OAuth 2.0 calendar sync between the platform and Microsoft Graph, with a background command that reconciles historical leave data against the calendar. Notifications route through a hierarchy-driven organizational entity table instead of hardcoded roles.",
+  "techStack": ["PHP", "Laravel", "Microsoft Graph API", "OAuth 2.0", "MySQL"],
+  "impact": "43 hours"
 }

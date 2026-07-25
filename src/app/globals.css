@@ -161,10 +161,6 @@ body {
   @apply bg-primary text-white;
 }
 
-.rehype-code-title {
-  @apply text-primary-content rounded-t-md bg-[#05101a] px-6 py-3 text-sm font-medium;
-}
-
 h2,
 h3 {
   scroll-margin-top: 5.25rem;
@@ -193,4 +189,10 @@ section {
     display: none;
   }
   scrollbar-width: none;
+}
+
+/* Flips pure-black brand marks (e.g. the Next.js logo) to white so they
+   stay visible against the dark theme's marquee background. */
+[data-theme='dark'] .invert-on-dark {
+  filter: invert(1);
 }

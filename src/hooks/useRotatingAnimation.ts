@@ -15,23 +15,14 @@ function useRotatingAnimation({
   const ellipseAngle = useRef<number>(initialAngle)
 
   useEffect(() => {
-    const rotateEllipse = () => {
+    const intervalId = setInterval(() => {
+      ellipseAngle.current = ellipseAngle.current < 90 ? ellipseAngle.current + rotationStep : 0
       if (ellipseRef.current) {
         ellipseRef.current.style.transform = `rotate(${ellipseAngle.current}deg)`
       }
-      requestAnimationFrame(rotateEllipse)
-    }
-
-    const intervalId = setInterval(() => {
-      ellipseAngle.current = ellipseAngle.current < 90 ? ellipseAngle.current + rotationStep : 0
     }, interval)
 
-    const frameId = requestAnimationFrame(rotateEllipse)
-
-    return () => {
-      clearInterval(intervalId)
-      cancelAnimationFrame(frameId)
-    }
+    return () => clearInterval(intervalId)
   }, [rotationStep, interval])
 
   return ellipseRef as React.RefObject<SVGSVGElement>

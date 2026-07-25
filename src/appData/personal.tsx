@@ -1,10 +1,9 @@
-import { Codepen, Facebook, GithubIcon, Instagram, LinkedIn, X } from '@/utils/icons'
+import { GithubIcon, LinkedIn } from '@/utils/icons'
 
 export const socials = [
-  { href: '', label: 'GitHub', icon: <GithubIcon /> },
-  { href: '', label: 'LinkedIn', icon: <LinkedIn /> },
-  { href: '', label: 'Codepen', icon: <Codepen /> },
-  { href: '', label: 'X (Twitter)', icon: <X /> },
-  { href: '', label: 'Instagram', icon: <Instagram /> },
-  { href: '', label: 'Facebook', icon: <Facebook /> },
+  { href: 'https://github.com/mhamza1125', label: 'GitHub', icon: <GithubIcon /> },
+  { href: 'https://linkedin.com/in/mhamza1125', label: 'LinkedIn', icon: <LinkedIn /> },
 ]
+
+export const contactEmail = 'mhamza1125@gmail.com'
+export const contactPhone = '+92 331 4657496'

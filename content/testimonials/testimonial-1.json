@@ -1,8 +1,6 @@
 {
-  "name": "John Doe",
-  "title": "CEO",
-  "feedback": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut purus eget sapien egestas fermentum eget auctor justo. Nullam sit amet nunc nec purus tincidunt aliquam. Nullam sit amet nunc nec purus tincidunt aliquam.",
-  "image": "https://i.pravatar.cc/150?img=12",
-  "stars": 3,
-  "createdAt": "2025-01-01"
+  "name": "Samuel Legros",
+  "title": "SS2i Services, France",
+  "feedback": "What started as one platform expanded into 20+ projects over 20 months — 93% of assigned tasks delivered across 960 hours. The kind of collaborator any team is happy to keep working with for years.",
+  "createdAt": "2026-05-01"
 }

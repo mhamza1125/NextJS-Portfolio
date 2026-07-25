@@ -1,9 +1,8 @@
 {
   "priority": 1,
-  "title": "Color Contrast Collection",
-  "shortDescription": "Curated Background with Text colors contrast, help you to pick best contrast for your websites",
-  "cover": "https://res.cloudinary.com/dyvkdwzcj/image/upload/v1645090814/color-contrast_n598kw.png",
-  "livePreview": "https://example.com/alpha",
-  "type": "Client Work 🙍‍♂️",
-  "siteAge": "1 month old"
+  "title": "Transport & Logistics Planning Platform",
+  "role": "Sole engineer — backend, frontend & infrastructure",
+  "description": "The most technically complex build of a 20-month agency engagement: a real-time scheduling platform for a road freight carrier. Deep SAGE X3 ERP integration drives fleet and cargo data, while a Laravel Reverb WebSocket layer powers live multi-fleet scheduling grids without race conditions. CO2-aware geocoding and full RBAC round out the system.",
+  "techStack": ["PHP", "Laravel", "TypeScript", "SAGE X3 ERP", "WebSockets", "Cypress"],
+  "impact": "236 tasks · 481 hours"
 }

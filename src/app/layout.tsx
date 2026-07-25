@@ -9,16 +9,25 @@ import { Fira_Code } from 'next/font/google'
 
 const firaCode = Fira_Code({ subsets: ['latin'], weight: ['300', '400', '500', '600', '700'] })
 
-const title = 'John Doe | Full-Stack Web Developer in Chicago'
+const title = 'Muhammad Hamza | Senior Backend Engineer — Laravel, PHP, AI Integrations'
 
 const description =
-  "Skilled full-stack web developer in Chicago. I build responsive, user-friendly websites with React, NextJS, and NodeJS. Let's bring your vision to life. Hire me today!"
+  'Senior backend engineer with 6+ years shipping production Laravel/PHP systems, REST APIs, ERP integrations, and AI-powered features for distributed teams across Europe. Open to remote roles.'
 
 export const metadata: Metadata = {
   title,
   description,
   category: 'technology',
   metadataBase: new URL(siteUrl),
+  keywords: [
+    'Muhammad Hamza',
+    'Backend Engineer',
+    'Laravel Developer',
+    'PHP Developer',
+    'REST API',
+    'AI Integration',
+    'Remote Software Engineer',
+  ],
   alternates: {
     canonical: siteUrl,
   },
@@ -26,14 +35,13 @@ export const metadata: Metadata = {
     title,
     description,
     url: siteUrl,
-    siteName: 'John Doe Portfolio',
+    siteName: 'Muhammad Hamza — Backend Engineer',
     type: 'website',
   },
   twitter: {
     title,
     description,
     card: 'summary_large_image',
-    creator: '@Basit_Miyanji',
   },
 }
 

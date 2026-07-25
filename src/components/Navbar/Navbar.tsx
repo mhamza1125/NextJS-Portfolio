@@ -12,12 +12,16 @@ const navItems = [
     href: '/',
   },
   {
-    label: '_projects',
-    href: '/#projects',
+    label: '_about',
+    href: '/#about',
   },
   {
-    label: '_services',
-    href: '/#services',
+    label: '_experience',
+    href: '/#experience',
+  },
+  {
+    label: '_projects',
+    href: '/#projects',
   },
   {
     label: '_contact-me',
@@ -42,7 +46,7 @@ const Navbar = () => {
           <Link href="/">
             <div className="animate-fade-up text-primary-content relative flex items-center gap-3 transition-all duration-300 md:static">
               <Logo />
-              <span className="text-primary-content">john_doe</span>
+              <span className="text-primary-content">muhammad_hamza</span>
             </div>
           </Link>
         )}

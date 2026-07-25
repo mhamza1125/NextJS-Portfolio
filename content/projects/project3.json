@@ -1,11 +1,8 @@
 {
   "priority": 3,
-  "title": "Project Epsilon",
-  "shortDescription": "A collection of engaging coding challenges designed to help developers improve their ReactJS skills by writing functional business logic. Your task is to make it functional by writing business logic, to improve your frontend skills",
-  "cover": "https://res.cloudinary.com/dyvkdwzcj/image/upload/v1656971294/waitlist-template_qr4l9k.png",
-  "type": "Free 🔥",
-  "livePreview": "https://example.com/epsilon",
-  "githubLink": "https://github.com/example/ReactJS-Coding-Challenges",
-  "githubStars": "40 Stars",
-  "numberOfSales": "138 Sales"
+  "title": "Volunteer Association Management App",
+  "role": "Backend engineer",
+  "description": "A CERFA tax-receipt system for a French non-profit, covering primary and secondary receipts and committee signature workflows. Resolved cross-engine MariaDB/MySQL compatibility issues around cardinality and null handling that were silently affecting exports.",
+  "techStack": ["PHP", "MariaDB", "PDF Generation", "Excel Exports"],
+  "impact": "74 hours"
 }

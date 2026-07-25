@@ -1,12 +1,8 @@
 {
   "priority": 4,
-  "title": "Ejucationzz",
-  "shortDescription": "Ejucationzz is a directory site I created for myself using Next.js. On Ejucationzz, you can find free and paid online and offline courses available in Pakistan. 14 academies and 12 main categories, each with subcategories, have been listed.",
-  "cover": "https://res.cloudinary.com/dyvkdwzcj/image/upload/v1598035107/pomodoro-clock_ctp2af.png",
-  "type": "New 🔥",
-  "livePreview": "https://example.com/Ejucationzz",
-  "siteAge": "4 months old",
-  "visitors": "100 Visitors",
-  "githubLink": "",
-  "earned": ""
+  "title": "Multi-Tenant ERP System",
+  "role": "Freelance backend engineer",
+  "description": "A modular ERP covering HR, inventory, and sales automation for multiple clients from a single codebase, with per-client feature toggles and role-based access control. Indexing and schema redesign cut database response times 35–40% on the highest-traffic tenant.",
+  "techStack": ["PHP", "REST APIs", "Vue.js", "MySQL"],
+  "impact": "Freelance engagement"
 }
