@@ -1,9 +1,10 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 import Footer from '@/components/Footer/Footer'
 import Navbar from '@/components/Navbar/Navbar'
 import ThemeMenu from '@/components/Theme/ThemeMenu'
+import { siteUrl } from '@/lib/site'
 import { Fira_Code } from 'next/font/google'
 
 const firaCode = Fira_Code({ subsets: ['latin'], weight: ['300', '400', '500', '600', '700'] })
@@ -13,20 +14,18 @@ const title = 'John Doe | Full-Stack Web Developer in Chicago'
 const description =
   "Skilled full-stack web developer in Chicago. I build responsive, user-friendly websites with React, NextJS, and NodeJS. Let's bring your vision to life. Hire me today!"
 
-const url = process.env.NEXT_PUBLIC_SITE_URL
-
 export const metadata: Metadata = {
   title,
   description,
   category: 'technology',
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL!),
+  metadataBase: new URL(siteUrl),
   alternates: {
-    canonical: url,
+    canonical: siteUrl,
   },
   openGraph: {
     title,
     description,
-    url,
+    url: siteUrl,
     siteName: 'John Doe Portfolio',
     type: 'website',
   },
@@ -36,6 +35,12 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     creator: '@Basit_Miyanji',
   },
+}
+
+export const viewport: Viewport = {
+  themeColor: '#011627',
+  width: 'device-width',
+  initialScale: 1,
 }
 
 export default function RootLayout({

@@ -11,7 +11,12 @@ const ContactForm = () => {
 
   if (status?.success) {
     return (
-      <p className="text-accent self-center text-center text-2xl font-medium">{status.message}</p>
+      <p
+        role="status"
+        aria-live="polite"
+        className="text-accent self-center text-center text-2xl font-medium">
+        {status.message}
+      </p>
     )
   }
 
@@ -35,7 +40,11 @@ const ContactForm = () => {
         rows={7}
         required
       />
-      {!status?.success && <p className="my-2 font-light text-red-600">{status?.message}</p>}
+      {status?.message && (
+        <p role="alert" aria-live="assertive" className="my-2 font-light text-red-600">
+          {status.message}
+        </p>
+      )}
       <Button text={isPending ? 'Submitting...' : 'Submit'} disabled={isPending} />
     </form>
   )
