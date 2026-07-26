@@ -26,7 +26,7 @@ const ThemeMenu = () => {
   }
 
   return (
-    <div ref={menuRef} className="fixed right-6 bottom-4 z-50 md:right-11 md:bottom-11">
+    <div ref={menuRef} className="fixed bottom-4 left-6 z-50 md:bottom-11 md:left-11">
       <div
         onClick={() => setShowThemeMenu(!showThemeMenu)}
         className="bg-neutral cursor-pointer rounded-full p-1.5 md:p-2">
@@ -39,7 +39,7 @@ const ThemeMenu = () => {
       </div>
 
       {showThemeMenu && (
-        <div className="bg-secondary animate-fade-in border-border absolute right-0 bottom-full mb-5 space-y-3 rounded-xl border p-3 md:space-y-4 md:p-5">
+        <div className="bg-secondary animate-fade-in border-border absolute bottom-full left-0 mb-5 space-y-3 rounded-xl border p-3 md:space-y-4 md:p-5">
           <div className="text-primary-content border-border flex items-center justify-between border-b pb-3 md:pb-4">
             <span className="text-sm md:text-base">_select-theme</span>
             <CloseIcon

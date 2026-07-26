@@ -4,6 +4,7 @@ import './globals.css'
 import Footer from '@/components/Footer/Footer'
 import Navbar from '@/components/Navbar/Navbar'
 import ThemeMenu from '@/components/Theme/ThemeMenu'
+import WhatsAppButton from '@/components/WhatsApp/WhatsAppButton'
 import { siteUrl } from '@/lib/site'
 import { Fira_Code } from 'next/font/google'
 
@@ -64,6 +65,7 @@ export default function RootLayout({
         </header>
         {children}
         <ThemeMenu />
+        <WhatsAppButton />
         <Footer />
       </body>
     </html>

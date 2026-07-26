@@ -7,3 +7,4 @@ export const socials = [
 
 export const contactEmail = 'mhamza1125@gmail.com'
 export const contactPhone = '+92 331 4657496'
+export const whatsappNumber = '923314657496'
