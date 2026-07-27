@@ -1,6 +1,6 @@
 import { whatsappNumber } from '@/appData/personal'
 import { WhatsAppIcon } from '@/utils/icons'
-import { HeroImage } from '@/utils/images'
+import { WhatsAppImage } from '@/utils/images'
 import Image from 'next/image'
 
 const whatsappMessage = "Hi Hamza! I'd like to get in touch regarding a project."
@@ -26,7 +26,7 @@ const WhatsAppButton = () => {
 
       <span className="relative flex size-12 shrink-0 items-center justify-center rounded-full shadow-lg transition-transform duration-300 group-hover:scale-105 md:size-14">
         <span className="relative block size-full overflow-hidden rounded-full ring-2 ring-[#25D366]/70">
-          <Image src={HeroImage} fill sizes="56px" alt="Muhammad Hamza" className="object-cover" />
+          <Image src={WhatsAppImage} fill sizes="56px" alt="Muhammad Hamza" className="object-cover" />
         </span>
         <span className="border-primary absolute -right-0.5 -bottom-0.5 flex size-5 items-center justify-center rounded-full border-2 bg-[#25D366] md:size-6">
           <WhatsAppIcon className="size-3 text-white md:size-3.5" />
